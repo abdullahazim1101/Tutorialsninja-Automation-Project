@@ -1,0 +1,3 @@
+[2026-07-08 10:16:40] [INFO] Test log started for: Scan the entire home page for any accessibility violations using axe-core
+[2026-07-08 10:16:40] [INFO] Started test method: tests.AccessibilityTest.scanEntireHomePageForViolations
+[2026-07-08 10:16:43] [INFO] Finished with status: PASSED (2589 ms)

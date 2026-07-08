@@ -1,3 +1,0 @@
-[2026-07-08 09:42:34] [INFO] Test log started for: Scan home page against WCAG 2.0 Level A and Level AA accessibility standards
-[2026-07-08 09:42:34] [INFO] Started test method: tests.AccessibilityTest.scanForWcagComplianceViolations
-[2026-07-08 09:42:36] [INFO] Finished with status: PASSED (1365 ms)

@@ -1,0 +1,3 @@
+[2026-07-08 10:16:51] [INFO] Test log started for: Open the registration form from My Account > Register and scan that page for accessibility violations
+[2026-07-08 10:16:51] [INFO] Started test method: tests.AccessibilityTest.scanRegistrationForViolations
+[2026-07-08 10:16:54] [INFO] Finished with status: PASSED (2493 ms)
