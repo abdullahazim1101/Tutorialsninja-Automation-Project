@@ -2,6 +2,10 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="API Suite" parallel="false">
 
+    <listeners>
+        <listener class-name="listeners.TestCaseNameListener"/>
+    </listeners>
+
     <test name="API Tests Only">
         <classes>
             <class name="tests.ApiTest"/>
